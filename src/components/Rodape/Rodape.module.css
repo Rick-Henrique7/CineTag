@@ -1,7 +1,8 @@
 .rodape {
     display: flex;
     justify-content: center;
-    background-color: var(--preto) ;
+    background-color: var(--preto);
+    margin-top: auto;
 }
 
 .rodape h2 {
