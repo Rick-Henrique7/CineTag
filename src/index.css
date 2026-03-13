@@ -1,0 +1,15 @@
+:root {
+  --font: "Montserrat", sans-serif;
+  --branco: #FFFFFF;
+  --preto: #000000;
+  --cinza: gray;
+}
+
+body{
+  margin: 0;
+  font-family: var(--font);
+}
+html{
+  height: 100%;
+  width: 100%;
+}
